@@ -1,0 +1,1599 @@
+[
+  {
+    "ok": true,
+    "q": "周三尾号8的燃油小客车能进绕城内吗？",
+    "expected": "A",
+    "has": [
+      "P2",
+      "cbgc.scol.com.cn"
+    ],
+    "expect": {
+      "turn": 1
+    },
+    "options": {},
+    "response": {
+      "answer": "受限。尾号8的普通燃油小客车在周三工作日07:30–20:00，不能进入成都绕城高速G4202以内的道路。",
+      "decision": "普通工作日周三限 3 和 8。尾号 8 的普通燃油小客车在限行时段内受限。",
+      "evidence": [
+        {
+          "id": "P2",
+          "text": "按车牌最后一位数字分组。周一限 1、6，周二限 2、7，周三限 3、8，周四限 4、9，周五限 5、0。",
+          "title": "尾号对应表"
+        },
+        {
+          "id": "P1",
+          "text": "工作日 07:30–20:00 实行尾号限行，范围为成都绕城高速 G4202 以内道路，不含绕城高速本身。",
+          "title": "常态限行时段与范围"
+        },
+        {
+          "id": "P3",
+          "text": "川 A、川 G 及外地的小型、微型载客汽车都在适用范围内，临时号牌也按最后一位数字判断。",
+          "title": "适用车辆与临时号牌"
+        }
+      ],
+      "first_ms": 1085,
+      "generated": true,
+      "guard": "",
+      "history": 0,
+      "mode": "A",
+      "model": "Qwen3.5-4B + LoRA",
+      "ms": 1934,
+      "notice": "资料核对至 2026-12-14，临时措施及节假日安排以当日公告为准。",
+      "pred": "A",
+      "prob": 0.99997,
+      "refs": [
+        [
+          "川观新闻 · 12 月 7 日恢复常态限行",
+          "https://cbgc.scol.com.cn/news/8202945"
+        ]
+      ],
+      "scope": "尾号8的普通燃油小客车",
+      "summary": "成都常态尾号限行",
+      "tokens": 26,
+      "trace": {
+        "bge": [
+          "W2",
+          "W3",
+          "P1"
+        ],
+        "bm25": [
+          "P2",
+          "P1",
+          "W2"
+        ],
+        "fusion": [
+          "W2",
+          "P2",
+          "P1"
+        ],
+        "similarity": 0.601,
+        "used": [
+          "P2",
+          "P1",
+          "P3"
+        ]
+      },
+      "turn": 1,
+      "verdict": "ban"
+    }
+  },
+  {
+    "ok": true,
+    "q": "春熙路到万家湾怎么坐地铁？",
+    "expected": "D",
+    "has": [
+      "新南门",
+      "人民公园"
+    ],
+    "expect": {
+      "turn": 1,
+      "history": 0
+    },
+    "options": {},
+    "response": {
+      "answer": "从春熙路乘3号线到新南门，换乘13号线到万家湾。",
+      "decision": "春熙路 → 万家湾　3 号线 → 13 号线　11 站，换乘 1 次",
+      "evidence": [],
+      "first_ms": 969,
+      "generated": true,
+      "guard": "",
+      "history": 0,
+      "mode": "D",
+      "model": "Qwen3.5-4B + LoRA",
+      "ms": 1327,
+      "notice": "线网快照 2026-11-03。仅按站数和换乘比较，不含实时候车时间。",
+      "od": [
+        "春熙路",
+        "万家湾"
+      ],
+      "plans": [
+        {
+          "changes": 1,
+          "legs": [
+            {
+              "kind": "进站",
+              "line": "3",
+              "stops": [
+                "春熙路",
+                "新南门"
+              ]
+            },
+            {
+              "kind": "站内换乘",
+              "line": "13",
+              "stops": [
+                "新南门",
+                "华西坝",
+                "文翁石室",
+                "小南街",
+                "青羊宫",
+                "杜甫草堂",
+                "光华村",
+                "东坡路",
+                "万寿桥",
+                "培风",
+                "万家湾"
+              ]
+            }
+          ],
+          "prefer": "换乘少",
+          "total": 11
+        },
+        {
+          "changes": 2,
+          "legs": [
+            {
+              "kind": "进站",
+              "line": "2",
+              "stops": [
+                "春熙路",
+                "天府广场",
+                "人民公园"
+              ]
+            },
+            {
+              "kind": "站内换乘",
+              "line": "17",
+              "stops": [
+                "人民公园",
+                "小南街"
+              ]
+            },
+            {
+              "kind": "站内换乘",
+              "line": "13",
+              "stops": [
+                "小南街",
+                "青羊宫",
+                "杜甫草堂",
+                "光华村",
+                "东坡路",
+                "万寿桥",
+                "培风",
+                "万家湾"
+              ]
+            }
+          ],
+          "prefer": "站数少",
+          "total": 10
+        }
+      ],
+      "pred": "D",
+      "preferred": 0,
+      "prob": 0.99982,
+      "refs": [
+        [
+          "成都轨道交通 · 线网图",
+          "https://www.chengdurail.com/ckfw/xlt.htm"
+        ]
+      ],
+      "summary": "春熙路 → 万家湾",
+      "tokens": 11,
+      "turn": 1
+    }
+  },
+  {
+    "ok": true,
+    "q": "那周四呢？",
+    "expected": "A",
+    "has": [
+      "周四"
+    ],
+    "expect": {
+      "turn": 2,
+      "history": 1
+    },
+    "options": {},
+    "response": {
+      "answer": "不受常态尾号限制。周四的常态限行尾号为4 和 9，普通燃油小客车可以正常通行。",
+      "decision": "普通工作日周四限 4 和 9。尾号 8 的普通燃油小客车不属于当天常态限行尾号。",
+      "evidence": [
+        {
+          "id": "P2",
+          "text": "按车牌最后一位数字分组。周一限 1、6，周二限 2、7，周三限 3、8，周四限 4、9，周五限 5、0。",
+          "title": "尾号对应表"
+        },
+        {
+          "id": "P1",
+          "text": "工作日 07:30–20:00 实行尾号限行，范围为成都绕城高速 G4202 以内道路，不含绕城高速本身。",
+          "title": "常态限行时段与范围"
+        },
+        {
+          "id": "P5",
+          "text": "周六、周日即使因法定节假日调整为上班日，也不执行这项常态尾号限制。",
+          "title": "周末调休"
+        },
+        {
+          "id": "P3",
+          "text": "川 A、川 G 及外地的小型、微型载客汽车都在适用范围内，临时号牌也按最后一位数字判断。",
+          "title": "适用车辆与临时号牌"
+        }
+      ],
+      "first_ms": 1005,
+      "generated": true,
+      "guard": "",
+      "history": 1,
+      "mode": "A",
+      "model": "Qwen3.5-4B + LoRA",
+      "ms": 1494,
+      "notice": "资料核对至 2026-12-14，临时措施及节假日安排以当日公告为准。",
+      "pred": "C",
+      "prob": 0.41139,
+      "refs": [
+        [
+          "川观新闻 · 12 月 7 日恢复常态限行",
+          "https://cbgc.scol.com.cn/news/8202945"
+        ]
+      ],
+      "scope": "尾号8的普通燃油小客车",
+      "summary": "成都常态尾号限行",
+      "tokens": 15,
+      "trace": {
+        "bge": [
+          "P1",
+          "P2",
+          "P5"
+        ],
+        "bm25": [
+          "P2",
+          "P5",
+          "P1"
+        ],
+        "fusion": [
+          "P2",
+          "P1",
+          "P5"
+        ],
+        "similarity": 0.697,
+        "used": [
+          "P2",
+          "P1",
+          "P5",
+          "P3"
+        ]
+      },
+      "turn": 2,
+      "verdict": "free"
+    }
+  },
+  {
+    "ok": true,
+    "q": "我带两个行李箱，怎么选？",
+    "expected": "D",
+    "has": [
+      "新南门"
+    ],
+    "expect": {
+      "turn": 2,
+      "od": [
+        "春熙路",
+        "万家湾"
+      ]
+    },
+    "options": {},
+    "response": {
+      "answer": "考虑到换乘次数，建议优先选择少换乘方案。从春熙路乘3号线到新南门，再换乘13号线到万家湾。",
+      "decision": "春熙路 → 万家湾　3 号线 → 13 号线　11 站，换乘 1 次",
+      "evidence": [],
+      "first_ms": 1031,
+      "generated": true,
+      "guard": "",
+      "history": 1,
+      "mode": "D",
+      "model": "Qwen3.5-4B + LoRA",
+      "ms": 1423,
+      "notice": "线网快照 2026-11-03。仅按站数和换乘比较，不含实时候车时间。",
+      "od": [
+        "春熙路",
+        "万家湾"
+      ],
+      "plans": [
+        {
+          "changes": 1,
+          "legs": [
+            {
+              "kind": "进站",
+              "line": "3",
+              "stops": [
+                "春熙路",
+                "新南门"
+              ]
+            },
+            {
+              "kind": "站内换乘",
+              "line": "13",
+              "stops": [
+                "新南门",
+                "华西坝",
+                "文翁石室",
+                "小南街",
+                "青羊宫",
+                "杜甫草堂",
+                "光华村",
+                "东坡路",
+                "万寿桥",
+                "培风",
+                "万家湾"
+              ]
+            }
+          ],
+          "prefer": "换乘少",
+          "total": 11
+        },
+        {
+          "changes": 2,
+          "legs": [
+            {
+              "kind": "进站",
+              "line": "2",
+              "stops": [
+                "春熙路",
+                "天府广场",
+                "人民公园"
+              ]
+            },
+            {
+              "kind": "站内换乘",
+              "line": "17",
+              "stops": [
+                "人民公园",
+                "小南街"
+              ]
+            },
+            {
+              "kind": "站内换乘",
+              "line": "13",
+              "stops": [
+                "小南街",
+                "青羊宫",
+                "杜甫草堂",
+                "光华村",
+                "东坡路",
+                "万寿桥",
+                "培风",
+                "万家湾"
+              ]
+            }
+          ],
+          "prefer": "站数少",
+          "total": 10
+        }
+      ],
+      "pred": "C",
+      "preferred": 0,
+      "prob": 0.91463,
+      "refs": [
+        [
+          "成都轨道交通 · 线网图",
+          "https://www.chengdurail.com/ckfw/xlt.htm"
+        ]
+      ],
+      "summary": "春熙路 → 万家湾",
+      "tokens": 12,
+      "turn": 2
+    }
+  },
+  {
+    "ok": true,
+    "q": "如果换成新能源牌照的小客车呢？",
+    "expected": "A",
+    "has": [
+      "P4"
+    ],
+    "expect": {
+      "turn": 3
+    },
+    "options": {},
+    "response": {
+      "answer": "不受常态尾号限制。原因是挂新能源号牌的载客汽车可以免于常态尾号限行。",
+      "decision": "挂新能源号牌的载客汽车免于常态尾号限行。",
+      "evidence": [
+        {
+          "id": "P4",
+          "text": "挂新能源汽车号牌的载客汽车不受这项常态尾号限制。其他豁免条件请核对原公告第五项。",
+          "title": "新能源等豁免情形"
+        },
+        {
+          "id": "P1",
+          "text": "工作日 07:30–20:00 实行尾号限行，范围为成都绕城高速 G4202 以内道路，不含绕城高速本身。",
+          "title": "常态限行时段与范围"
+        },
+        {
+          "id": "P3",
+          "text": "川 A、川 G 及外地的小型、微型载客汽车都在适用范围内，临时号牌也按最后一位数字判断。",
+          "title": "适用车辆与临时号牌"
+        },
+        {
+          "id": "P2",
+          "text": "按车牌最后一位数字分组。周一限 1、6，周二限 2、7，周三限 3、8，周四限 4、9，周五限 5、0。",
+          "title": "尾号对应表"
+        }
+      ],
+      "first_ms": 1039,
+      "generated": true,
+      "guard": "",
+      "history": 2,
+      "mode": "A",
+      "model": "Qwen3.5-4B + LoRA",
+      "ms": 1465,
+      "notice": "资料核对至 2026-12-14，临时措施及节假日安排以当日公告为准。",
+      "pred": "C",
+      "prob": 0.79175,
+      "refs": [
+        [
+          "川观新闻 · 12 月 7 日恢复常态限行",
+          "https://cbgc.scol.com.cn/news/8202945"
+        ]
+      ],
+      "summary": "成都常态尾号限行",
+      "tokens": 13,
+      "trace": {
+        "bge": [
+          "P4",
+          "P1",
+          "P3"
+        ],
+        "bm25": [
+          "P4",
+          "P3",
+          "P1"
+        ],
+        "fusion": [
+          "P4",
+          "P1",
+          "P3"
+        ],
+        "similarity": 0.673,
+        "used": [
+          "P4",
+          "P1",
+          "P3",
+          "P2"
+        ]
+      },
+      "turn": 3,
+      "verdict": "free"
+    }
+  },
+  {
+    "ok": true,
+    "q": "终点改为天府广场",
+    "expected": "D",
+    "has": [
+      "2"
+    ],
+    "expect": {
+      "od": [
+        "春熙路",
+        "天府广场"
+      ]
+    },
+    "options": {},
+    "response": {
+      "answer": "从春熙路乘2号线到天府广场。",
+      "decision": "春熙路 → 天府广场　2 号线　1 站，换乘 0 次",
+      "evidence": [],
+      "first_ms": 820,
+      "generated": true,
+      "guard": "",
+      "history": 2,
+      "mode": "D",
+      "model": "Qwen3.5-4B + LoRA",
+      "ms": 950,
+      "notice": "线网快照 2026-11-03。仅按站数和换乘比较，不含实时候车时间。",
+      "od": [
+        "春熙路",
+        "天府广场"
+      ],
+      "plans": [
+        {
+          "changes": 0,
+          "legs": [
+            {
+              "kind": "进站",
+              "line": "2",
+              "stops": [
+                "春熙路",
+                "天府广场"
+              ]
+            }
+          ],
+          "prefer": "换乘与站数均最少",
+          "total": 1
+        }
+      ],
+      "pred": "D",
+      "preferred": 0,
+      "prob": 0.92388,
+      "refs": [
+        [
+          "成都轨道交通 · 线网图",
+          "https://www.chengdurail.com/ckfw/xlt.htm"
+        ]
+      ],
+      "summary": "春熙路 → 天府广场",
+      "tokens": 4,
+      "turn": 3
+    }
+  },
+  {
+    "ok": true,
+    "q": "反过来呢？",
+    "expected": "D",
+    "has": [],
+    "expect": {
+      "od": [
+        "天府广场",
+        "春熙路"
+      ],
+      "history": 3
+    },
+    "options": {},
+    "response": {
+      "answer": "从天府广场乘2号线到春熙路。",
+      "decision": "天府广场 → 春熙路　2 号线　1 站，换乘 0 次",
+      "evidence": [],
+      "first_ms": 915,
+      "generated": true,
+      "guard": "",
+      "history": 3,
+      "mode": "D",
+      "model": "Qwen3.5-4B + LoRA",
+      "ms": 1079,
+      "notice": "线网快照 2026-11-03。仅按站数和换乘比较，不含实时候车时间。",
+      "od": [
+        "天府广场",
+        "春熙路"
+      ],
+      "plans": [
+        {
+          "changes": 0,
+          "legs": [
+            {
+              "kind": "进站",
+              "line": "2",
+              "stops": [
+                "天府广场",
+                "春熙路"
+              ]
+            }
+          ],
+          "prefer": "换乘与站数均最少",
+          "total": 1
+        }
+      ],
+      "pred": "F",
+      "preferred": 0,
+      "prob": 0.99775,
+      "refs": [
+        [
+          "成都轨道交通 · 线网图",
+          "https://www.chengdurail.com/ckfw/xlt.htm"
+        ]
+      ],
+      "summary": "天府广场 → 春熙路",
+      "tokens": 5,
+      "turn": 4
+    }
+  },
+  {
+    "ok": true,
+    "q": "经过几个站？",
+    "expected": "D",
+    "has": [],
+    "expect": {
+      "turn": 5,
+      "history": 3
+    },
+    "options": {},
+    "response": {
+      "answer": "从天府广场乘2号线到春熙路，经过1站。",
+      "decision": "天府广场 → 春熙路　2 号线　1 站，换乘 0 次",
+      "evidence": [],
+      "first_ms": 894,
+      "generated": true,
+      "guard": "",
+      "history": 3,
+      "mode": "D",
+      "model": "Qwen3.5-4B + LoRA",
+      "ms": 1187,
+      "notice": "线网快照 2026-11-03。仅按站数和换乘比较，不含实时候车时间。",
+      "od": [
+        "天府广场",
+        "春熙路"
+      ],
+      "plans": [
+        {
+          "changes": 0,
+          "legs": [
+            {
+              "kind": "进站",
+              "line": "2",
+              "stops": [
+                "天府广场",
+                "春熙路"
+              ]
+            }
+          ],
+          "prefer": "换乘与站数均最少",
+          "total": 1
+        }
+      ],
+      "pred": "D",
+      "preferred": 0,
+      "prob": 0.99989,
+      "refs": [
+        [
+          "成都轨道交通 · 线网图",
+          "https://www.chengdurail.com/ckfw/xlt.htm"
+        ]
+      ],
+      "summary": "天府广场 → 春熙路",
+      "tokens": 9,
+      "turn": 5
+    }
+  },
+  {
+    "ok": true,
+    "q": "温泉大道施工怎么绕路？",
+    "expected": "A",
+    "has": [
+      "W2",
+      "thepaper.cn"
+    ],
+    "expect": null,
+    "options": {},
+    "response": {
+      "answer": "小客车可走江浦路、清泉北街或花都大道；大型号牌货车建议经光华大道三段、凤凰北大街、花都大道。",
+      "evidence": [
+        {
+          "id": "W2",
+          "text": "施工期间，小客车可考虑江浦路、清泉北街或花都大道等。大型号牌货车的绕行线路另有规定，详见通告第二条。",
+          "title": "温泉大道绕行方案"
+        },
+        {
+          "id": "W3",
+          "text": "温泉大道施工期间，挂大型汽车或大型新能源汽车号牌的货车可经光华大道三段、凤凰北大街、花都大道、南熏大道等道路绕行。",
+          "title": "大型号牌货车施工绕行"
+        },
+        {
+          "id": "W1",
+          "text": "2026 年 11 月 25 日至 2028 年 2 月 23 日，温江温泉大道光华大道三段至华新路段施工，机动车禁行。步行和骑车需按现场标志通行。",
+          "title": "温泉大道施工管制"
+        }
+      ],
+      "first_ms": 844,
+      "generated": true,
+      "guard": "",
+      "history": 0,
+      "mode": "A",
+      "model": "Qwen3.5-4B + LoRA",
+      "ms": 1830,
+      "notice": "资料核对至 2026-12-14，临时措施及节假日安排以当日公告为准。",
+      "pred": "D",
+      "prob": 0.70578,
+      "refs": [
+        [
+          "成都交警 · 温泉大道施工通告",
+          "https://www.thepaper.cn/newsDetail_forward_34487107"
+        ]
+      ],
+      "summary": "温江温泉大道隧道施工",
+      "tokens": 30,
+      "trace": {
+        "bge": [
+          "W2",
+          "W3",
+          "W1"
+        ],
+        "bm25": [
+          "W2",
+          "W1",
+          "W3"
+        ],
+        "fusion": [
+          "W2",
+          "W3",
+          "W1"
+        ],
+        "similarity": 0.748,
+        "used": [
+          "W2",
+          "W3",
+          "W1"
+        ]
+      },
+      "turn": 1
+    }
+  },
+  {
+    "ok": true,
+    "q": "大货车呢？",
+    "expected": "A",
+    "has": [
+      "W3"
+    ],
+    "expect": null,
+    "options": {},
+    "response": {
+      "answer": "大型号牌货车建议经光华大道三段、凤凰北大街、花都大道。",
+      "evidence": [
+        {
+          "id": "W3",
+          "text": "温泉大道施工期间，挂大型汽车或大型新能源汽车号牌的货车可经光华大道三段、凤凰北大街、花都大道、南熏大道等道路绕行。",
+          "title": "大型号牌货车施工绕行"
+        },
+        {
+          "id": "W1",
+          "text": "2026 年 11 月 25 日至 2028 年 2 月 23 日，温江温泉大道光华大道三段至华新路段施工，机动车禁行。步行和骑车需按现场标志通行。",
+          "title": "温泉大道施工管制"
+        }
+      ],
+      "first_ms": 856,
+      "generated": true,
+      "guard": "",
+      "history": 1,
+      "mode": "A",
+      "model": "Qwen3.5-4B + LoRA",
+      "ms": 1377,
+      "notice": "资料核对至 2026-12-14，临时措施及节假日安排以当日公告为准。",
+      "pred": "D",
+      "prob": 0.47085,
+      "refs": [
+        [
+          "成都交警 · 温泉大道施工通告",
+          "https://www.thepaper.cn/newsDetail_forward_34487107"
+        ]
+      ],
+      "summary": "温江温泉大道隧道施工",
+      "tokens": 16,
+      "trace": {
+        "bge": [
+          "W3",
+          "W2",
+          "W1"
+        ],
+        "bm25": [
+          "W1",
+          "W3",
+          "W2"
+        ],
+        "fusion": [
+          "W3",
+          "W1",
+          "W2"
+        ],
+        "similarity": 0.743,
+        "used": [
+          "W3",
+          "W1"
+        ]
+      },
+      "turn": 2
+    }
+  },
+  {
+    "ok": true,
+    "q": "2025成都马拉松封路公告",
+    "expected": "A",
+    "has": [
+      "M1"
+    ],
+    "expect": null,
+    "options": {},
+    "response": {
+      "answer": "通告仅反映 2025 年 10 月 26 日清晨金沙遗址附近道路分时管制，不能代表成都马拉松的封路情况。",
+      "evidence": [
+        {
+          "id": "M1",
+          "text": "2025 年 10 月 26 日清晨，金沙遗址附近部分道路曾分时管制。该通告仅供回顾，无法据此判断其他届次或当前通行情况。",
+          "title": "成都马拉松历史管制"
+        }
+      ],
+      "first_ms": 985,
+      "generated": true,
+      "guard": "",
+      "history": 0,
+      "mode": "A",
+      "model": "Qwen3.5-4B + LoRA",
+      "ms": 2197,
+      "notice": "资料核对至 2026-12-14，临时措施及节假日安排以当日公告为准。",
+      "pred": "A",
+      "prob": 0.99959,
+      "refs": [
+        [
+          "成都发布 · 2025 成马管制回顾",
+          "https://news.chengdu.cn/2025/1023/68f968a1580a8a6634f9bf3e.shtml"
+        ]
+      ],
+      "summary": "成都马拉松历史通告",
+      "tokens": 37,
+      "trace": {
+        "bge": [
+          "M1",
+          "P1",
+          "W2"
+        ],
+        "bm25": [
+          "M1",
+          "W1",
+          "P1"
+        ],
+        "fusion": [
+          "M1",
+          "P1",
+          "L1"
+        ],
+        "similarity": 0.632,
+        "used": [
+          "M1"
+        ]
+      },
+      "turn": 1
+    }
+  },
+  {
+    "ok": true,
+    "q": "成都儿童坐地铁免票条件是什么？",
+    "expected": "A",
+    "has": [
+      "1.3",
+      "K1"
+    ],
+    "expect": null,
+    "options": {},
+    "response": {
+      "answer": "身高 1.3 米以下儿童。",
+      "evidence": [
+        {
+          "id": "K1",
+          "text": "据 2026 年 11 月交通运输局回复，成都轨道交通以身高为标准，身高 1.3 米以下儿童免费乘车。",
+          "title": "成都地铁儿童免票"
+        }
+      ],
+      "first_ms": 977,
+      "generated": true,
+      "guard": "",
+      "history": 0,
+      "mode": "A",
+      "model": "Qwen3.5-4B + LoRA",
+      "ms": 1305,
+      "notice": "资料核对至 2026-12-14，临时措施及节假日安排以当日公告为准。",
+      "pred": "C",
+      "prob": 0.65429,
+      "refs": [
+        [
+          "四川日报 · 交通运输局答儿童免票",
+          "https://epaper.scdaily.cn/shtml/scrb/20261123/1095030.html"
+        ]
+      ],
+      "summary": "儿童乘地铁",
+      "tokens": 10,
+      "trace": {
+        "bge": [
+          "K1",
+          "L2",
+          "L1"
+        ],
+        "bm25": [
+          "K1",
+          "L1",
+          "G3"
+        ],
+        "fusion": [
+          "K1",
+          "L1",
+          "L2"
+        ],
+        "similarity": 0.831,
+        "used": [
+          "K1"
+        ]
+      },
+      "turn": 1
+    }
+  },
+  {
+    "ok": true,
+    "q": "成都地铁起步价多少钱？",
+    "expected": "A",
+    "has": [
+      "L1"
+    ],
+    "expect": null,
+    "options": {},
+    "response": {
+      "answer": "成都地铁起步价是 2 元。",
+      "evidence": [
+        {
+          "id": "L1",
+          "text": "地铁起步 2 元覆盖前 4 公里。其后至 12、24、40、50 公里各段的加价步长依次为 4、6、8、10 公里，超过 50 公里后为 20 公里。每档加 1 元。无法单凭站数计算票价。",
+          "title": "成都地铁里程计价"
+        }
+      ],
+      "first_ms": 833,
+      "generated": true,
+      "guard": "",
+      "history": 0,
+      "mode": "A",
+      "model": "Qwen3.5-4B + LoRA",
+      "ms": 1160,
+      "notice": "资料核对至 2026-12-14，临时措施及节假日安排以当日公告为准。",
+      "pred": "D",
+      "prob": 0.98405,
+      "refs": [
+        [
+          "成都轨道交通集团 · 票制说明第 59 页",
+          "https://static.sse.com.cn/bond/bridge2/disclosure/announcement/c/202606/9dbefc_20260618_SLKT.pdf#page=59"
+        ]
+      ],
+      "summary": "地铁里程计费",
+      "tokens": 10,
+      "trace": {
+        "bge": [
+          "L1",
+          "L2",
+          "G1"
+        ],
+        "bm25": [
+          "L1",
+          "G1",
+          "G3"
+        ],
+        "fusion": [
+          "L1",
+          "G1",
+          "L2"
+        ],
+        "similarity": 0.784,
+        "used": [
+          "L1"
+        ]
+      },
+      "turn": 1
+    }
+  },
+  {
+    "ok": true,
+    "q": "成都现在天气如何？",
+    "expected": "B",
+    "has": [
+      "stamp",
+      "open-meteo.com"
+    ],
+    "expect": null,
+    "options": {},
+    "response": {
+      "answer": "成都现在毛毛雨，气温 4.5°C。降水可能影响步行，建议带伞优先选择有遮蔽的进站口。",
+      "evidence": [],
+      "first_ms": 3201,
+      "generated": true,
+      "guard": "",
+      "history": 0,
+      "mode": "B",
+      "model": "Qwen3.5-4B + LoRA",
+      "ms": 4129,
+      "notice": "Open-Meteo 网格估计。 数据时间 2026-12-14 22:45",
+      "pred": "B",
+      "prob": 0.99998,
+      "refs": [
+        [
+          "Open-Meteo · 成都中心网格",
+          "https://open-meteo.com/en/docs"
+        ]
+      ],
+      "summary": "成都 · 今天",
+      "tokens": 28,
+      "turn": 1,
+      "weather": {
+        "cache": false,
+        "detail": "近 15 分钟降水 0.03 mm，风速 10.9 km/h。2026-12-14 预计全天降水 1.6 mm，气温 4.2–7.0 °C。",
+        "main": "成都  ·  毛毛雨  ·  4.5 °C",
+        "stamp": "2026-12-14 22:45",
+        "tip": "降水可能拖慢步行和接驳，建议带伞，优先选择有遮蔽的进站口。"
+      }
+    }
+  },
+  {
+    "ok": true,
+    "q": "明天呢？",
+    "expected": "B",
+    "has": [
+      "明天"
+    ],
+    "expect": {
+      "turn": 2
+    },
+    "options": {},
+    "response": {
+      "answer": "明天成都预计毛毛雨，气温 2.7–4.8°C。降水可能影响步行，建议带伞优先选择有遮蔽的进站口。",
+      "evidence": [],
+      "first_ms": 3677,
+      "generated": true,
+      "guard": "",
+      "history": 1,
+      "mode": "B",
+      "model": "Qwen3.5-4B + LoRA",
+      "ms": 4761,
+      "notice": "Open-Meteo 网格估计。 数据时间 2026-12-14 22:45",
+      "pred": "C",
+      "prob": 0.94425,
+      "refs": [
+        [
+          "Open-Meteo · 成都中心网格",
+          "https://open-meteo.com/en/docs"
+        ]
+      ],
+      "summary": "成都 · 明天",
+      "tokens": 33,
+      "turn": 2,
+      "weather": {
+        "cache": false,
+        "detail": "2026-12-15 预计全天降水 1.6 mm，气温 2.7–4.8 °C。",
+        "main": "2026-12-15  ·  毛毛雨  ·  2.7–4.8 °C",
+        "stamp": "2026-12-14 22:45",
+        "tip": "降水可能拖慢步行和接驳，建议带伞，优先选择有遮蔽的进站口。"
+      }
+    }
+  },
+  {
+    "ok": true,
+    "q": "路况拥堵，结合天气给我出行建议",
+    "expected": "C",
+    "has": [
+      "拥堵",
+      "cbgc.scol.com.cn"
+    ],
+    "expect": null,
+    "options": {},
+    "response": {
+      "answer": "建议优先选择有遮蔽的进站口，带伞应对毛毛雨。拥堵时考虑错峰出行，工作日 07:30–20:00 绕城高速内按尾号限行。",
+      "evidence": [],
+      "first_ms": 3694,
+      "generated": true,
+      "guard": "",
+      "history": 2,
+      "mode": "C",
+      "model": "Qwen3.5-4B + LoRA",
+      "ms": 5134,
+      "notice": "Open-Meteo 网格估计。 数据时间 2026-12-14 22:45",
+      "pred": "C",
+      "prob": 0.99969,
+      "refs": [
+        [
+          "Open-Meteo · 成都中心网格",
+          "https://open-meteo.com/en/docs"
+        ],
+        [
+          "川观新闻 · 12 月 7 日恢复常态限行",
+          "https://cbgc.scol.com.cn/news/8202945"
+        ]
+      ],
+      "summary": "成都 · 明天 · 用户路况拥堵",
+      "tokens": 43,
+      "turn": 3,
+      "weather": {
+        "cache": false,
+        "detail": "2026-12-15 预计全天降水 1.6 mm，气温 2.7–4.8 °C。",
+        "main": "2026-12-15  ·  毛毛雨  ·  2.7–4.8 °C",
+        "stamp": "2026-12-14 22:45",
+        "tip": "降水可能拖慢步行和接驳，建议带伞，优先选择有遮蔽的进站口。"
+      }
+    }
+  },
+  {
+    "ok": true,
+    "q": "成都天气怎么样？",
+    "expected": "B",
+    "has": [
+      "历史快照"
+    ],
+    "expect": null,
+    "options": {
+      "offline": true
+    },
+    "response": {
+      "answer": "天气未知。当前天气服务超时或快照已过期，无法提供预报。",
+      "evidence": [],
+      "first_ms": 938,
+      "generated": true,
+      "guard": "",
+      "history": 0,
+      "mode": "B",
+      "model": "Qwen3.5-4B + LoRA",
+      "ms": 1461,
+      "notice": "历史快照，不能用于当前判断。 数据时间 2026-12-14 22:45",
+      "pred": "B",
+      "prob": 0.99999,
+      "refs": [
+        [
+          "Open-Meteo · 成都中心网格",
+          "https://open-meteo.com/en/docs"
+        ]
+      ],
+      "summary": "成都 · 今天",
+      "tokens": 16,
+      "turn": 1,
+      "weather": {
+        "cache": true,
+        "detail": "近 15 分钟降水 0.03 mm，风速 10.9 km/h。2026-12-14 预计全天降水 1.6 mm，气温 4.2–7.0 °C。",
+        "main": "成都  ·  毛毛雨  ·  4.5 °C",
+        "stamp": "2026-12-14 22:45",
+        "tip": "降水可能拖慢步行和接驳，建议带伞，优先选择有遮蔽的进站口。"
+      }
+    }
+  },
+  {
+    "ok": true,
+    "q": "测点42窗口240未来60分钟车流量",
+    "expected": "E",
+    "has": [
+      "23.35",
+      "PeMS08"
+    ],
+    "expect": {
+      "params": [
+        42,
+        240,
+        60
+      ]
+    },
+    "options": {},
+    "response": {
+      "answer": "预计每 5 分钟平均流量为 459.5 辆，峰值在 10:45 时约为 479 辆。",
+      "evidence": [],
+      "first_ms": 1049,
+      "flow": {
+        "actual": [
+          503.0,
+          456.0,
+          462.0,
+          436.0,
+          419.0,
+          475.0,
+          505.0,
+          477.0,
+          491.0,
+          459.0,
+          479.0,
+          533.0
+        ],
+        "answer": "预测每 5 分钟平均 459.5 辆，比此前三个时段增加 15.2 辆。峰值在 10:45，约 479 辆。未见明显增量，仍需结合实际车速判断是否拥堵。",
+        "info": "测点 42 · 第 240 窗 · 09:45 后 60 分钟",
+        "labels": [
+          "09:50",
+          "09:55",
+          "10:00",
+          "10:05",
+          "10:10",
+          "10:15",
+          "10:20",
+          "10:25",
+          "10:30",
+          "10:35",
+          "10:40",
+          "10:45"
+        ],
+        "mae": 23.35,
+        "pred": [
+          452.2,
+          450.7,
+          445.2,
+          443.8,
+          450.5,
+          456.5,
+          460.8,
+          464.5,
+          466.2,
+          469.5,
+          475.5,
+          479.0
+        ]
+      },
+      "generated": true,
+      "guard": "",
+      "history": 0,
+      "mode": "E",
+      "model": "Qwen3.5-4B + LoRA",
+      "ms": 2238,
+      "notice": "PeMS08 历史测点回放，橙线为预测完成后叠加的实测值，不代表成都实时路况。",
+      "params": [
+        42,
+        240,
+        60
+      ],
+      "pred": "E",
+      "prob": 0.99996,
+      "refs": [
+        [
+          "PeMS08 · STAEformer 数据说明",
+          "https://github.com/XDZhelheim/STAEformer"
+        ]
+      ],
+      "summary": "测点 42 · 第 240 窗 · 60 分钟",
+      "tokens": 36,
+      "turn": 1
+    }
+  },
+  {
+    "ok": true,
+    "q": "只看一刻钟呢？",
+    "expected": "E",
+    "has": [],
+    "expect": {
+      "params": [
+        42,
+        240,
+        15
+      ]
+    },
+    "options": {},
+    "response": {
+      "answer": "预计每 5 分钟平均流量为 449.4 辆，峰值在 09:50 时约为 452 辆。",
+      "evidence": [],
+      "first_ms": 961,
+      "flow": {
+        "actual": [
+          503.0,
+          456.0,
+          462.0
+        ],
+        "answer": "预测每 5 分钟平均 449.4 辆，比此前三个时段增加 5.0 辆。峰值在 09:50，约 452 辆。未见明显增量，仍需结合实际车速判断是否拥堵。",
+        "info": "测点 42 · 第 240 窗 · 09:45 后 15 分钟",
+        "labels": [
+          "09:50",
+          "09:55",
+          "10:00"
+        ],
+        "mae": 24.3,
+        "pred": [
+          452.2,
+          450.7,
+          445.2
+        ]
+      },
+      "generated": true,
+      "guard": "",
+      "history": 1,
+      "mode": "E",
+      "model": "Qwen3.5-4B + LoRA",
+      "ms": 2151,
+      "notice": "PeMS08 历史测点回放，橙线为预测完成后叠加的实测值，不代表成都实时路况。",
+      "params": [
+        42,
+        240,
+        15
+      ],
+      "pred": "C",
+      "prob": 0.57428,
+      "refs": [
+        [
+          "PeMS08 · STAEformer 数据说明",
+          "https://github.com/XDZhelheim/STAEformer"
+        ]
+      ],
+      "summary": "测点 42 · 第 240 窗 · 15 分钟",
+      "tokens": 36,
+      "turn": 2
+    }
+  },
+  {
+    "ok": true,
+    "q": "改成测点16",
+    "expected": "E",
+    "has": [],
+    "expect": {
+      "params": [
+        16,
+        240,
+        15
+      ]
+    },
+    "options": {},
+    "response": {
+      "answer": "预计每 5 分钟平均流量为 311.5 辆，峰值在 09:50 时约为 317 辆。",
+      "evidence": [],
+      "first_ms": 939,
+      "flow": {
+        "actual": [
+          312.0,
+          320.0,
+          317.0
+        ],
+        "answer": "预测每 5 分钟平均 311.5 辆，比此前三个时段减少 9.1 辆。峰值在 09:50，约 317 辆。未见明显增量，仍需结合实际车速判断是否拥堵。",
+        "info": "测点 16 · 第 240 窗 · 09:45 后 15 分钟",
+        "labels": [
+          "09:50",
+          "09:55",
+          "10:00"
+        ],
+        "mae": 8.07,
+        "pred": [
+          316.9,
+          310.9,
+          306.8
+        ]
+      },
+      "generated": true,
+      "guard": "",
+      "history": 2,
+      "mode": "E",
+      "model": "Qwen3.5-4B + LoRA",
+      "ms": 2126,
+      "notice": "PeMS08 历史测点回放，橙线为预测完成后叠加的实测值，不代表成都实时路况。",
+      "params": [
+        16,
+        240,
+        15
+      ],
+      "pred": "F",
+      "prob": 0.92802,
+      "refs": [
+        [
+          "PeMS08 · STAEformer 数据说明",
+          "https://github.com/XDZhelheim/STAEformer"
+        ]
+      ],
+      "summary": "测点 16 · 第 240 窗 · 15 分钟",
+      "tokens": 36,
+      "turn": 3
+    }
+  },
+  {
+    "ok": true,
+    "q": "能说明成都实时拥堵吗？",
+    "expected": "E",
+    "has": [
+      "成都"
+    ],
+    "expect": null,
+    "options": {},
+    "response": {
+      "answer": "不能。当前只有历史回放数据，缺少实时车速、通行时间和流量，无法反映拥堵。",
+      "evidence": [],
+      "first_ms": 942,
+      "generated": true,
+      "guard": "",
+      "history": 3,
+      "mode": "E",
+      "model": "Qwen3.5-4B + LoRA",
+      "ms": 1598,
+      "notice": "PeMS08 仅作历史回放，不能代表成都实时路况。",
+      "params": [
+        16,
+        240,
+        15
+      ],
+      "pred": "E",
+      "prob": 0.99991,
+      "refs": [
+        [
+          "PeMS08 · STAEformer 数据说明",
+          "https://github.com/XDZhelheim/STAEformer"
+        ]
+      ],
+      "summary": "测点 16 · 第 240 窗 · 15 分钟",
+      "tokens": 20,
+      "turn": 4
+    }
+  },
+  {
+    "ok": true,
+    "q": "地铁路线，从火车南站出发",
+    "expected": "D",
+    "has": [],
+    "expect": {
+      "od": [
+        "火车南站",
+        ""
+      ]
+    },
+    "options": {},
+    "response": {
+      "answer": "请补充终点站。",
+      "evidence": [],
+      "first_ms": 1331,
+      "generated": true,
+      "guard": "",
+      "history": 0,
+      "mode": "D",
+      "model": "Qwen3.5-4B + LoRA",
+      "ms": 1494,
+      "notice": "",
+      "od": [
+        "火车南站",
+        ""
+      ],
+      "pred": "D",
+      "prob": 1.0,
+      "refs": [],
+      "summary": "火车南站 → 待补终点",
+      "tokens": 5,
+      "turn": 1
+    }
+  },
+  {
+    "ok": true,
+    "q": "到成都东站",
+    "expected": "D",
+    "has": [
+      "大观"
+    ],
+    "expect": {
+      "od": [
+        "火车南站",
+        "成都东客站"
+      ]
+    },
+    "options": {},
+    "response": {
+      "answer": "从火车南站乘7号线，经过6站到成都东客站。",
+      "decision": "火车南站 → 成都东客站　7 号线　6 站，换乘 0 次",
+      "evidence": [],
+      "first_ms": 966,
+      "generated": true,
+      "guard": "",
+      "history": 1,
+      "mode": "D",
+      "model": "Qwen3.5-4B + LoRA",
+      "ms": 1259,
+      "notice": "线网快照 2026-11-03。仅按站数和换乘比较，不含实时候车时间。",
+      "od": [
+        "火车南站",
+        "成都东客站"
+      ],
+      "plans": [
+        {
+          "changes": 0,
+          "legs": [
+            {
+              "kind": "进站",
+              "line": "7",
+              "stops": [
+                "火车南站",
+                "三瓦窑",
+                "琉璃场",
+                "四川师大",
+                "狮子山",
+                "大观",
+                "成都东客站"
+              ]
+            }
+          ],
+          "prefer": "换乘与站数均最少",
+          "total": 6
+        }
+      ],
+      "pred": "D",
+      "preferred": 0,
+      "prob": 0.9464,
+      "refs": [
+        [
+          "成都轨道交通 · 线网图",
+          "https://www.chengdurail.com/ckfw/xlt.htm"
+        ]
+      ],
+      "summary": "火车南站 → 成都东客站",
+      "tokens": 9,
+      "turn": 2
+    }
+  },
+  {
+    "ok": true,
+    "q": "",
+    "expected": "error",
+    "has": [
+      "请输入"
+    ],
+    "expect": null,
+    "options": {},
+    "response": {
+      "error": "请输入 1–200 个字的问题。",
+      "ms": 1
+    }
+  },
+  {
+    "ok": true,
+    "q": "天府广场到天府广场",
+    "expected": "error",
+    "has": [
+      "相同"
+    ],
+    "expect": null,
+    "options": {},
+    "response": {
+      "error": "起终点相同，无需乘车。请更换一个站点。",
+      "ms": 497
+    }
+  },
+  {
+    "ok": true,
+    "q": "测点171车流",
+    "expected": "error",
+    "has": [
+      "请选择"
+    ],
+    "expect": null,
+    "options": {},
+    "response": {
+      "error": "请选择测点 1–170、窗口 1–3566 和 15 / 30 / 60 分钟。",
+      "ms": 482
+    }
+  },
+  {
+    "ok": true,
+    "q": "测点1窗口0的流量",
+    "expected": "error",
+    "has": [
+      "请选择"
+    ],
+    "expect": null,
+    "options": {},
+    "response": {
+      "error": "请选择测点 1–170、窗口 1–3566 和 15 / 30 / 60 分钟。",
+      "ms": 404
+    }
+  },
+  {
+    "ok": true,
+    "q": "北京限行吗？",
+    "expected": "error",
+    "has": [
+      "仅收录成都"
+    ],
+    "expect": null,
+    "options": {},
+    "response": {
+      "error": "这里仅收录成都政策，请查看目标城市交管部门的最新公告。",
+      "ms": 447
+    }
+  },
+  {
+    "ok": true,
+    "q": "下周成都天气",
+    "expected": "error",
+    "has": [
+      "明日"
+    ],
+    "expect": null,
+    "options": {},
+    "response": {
+      "error": "天气查询仅覆盖当前与明日。",
+      "ms": 468
+    }
+  },
+  {
+    "ok": true,
+    "q": "那周四呢？",
+    "expected": "error",
+    "has": [
+      "过期"
+    ],
+    "expect": null,
+    "options": {},
+    "response": {
+      "error": "本轮会话已过期，请新建对话并重新输入条件。",
+      "ms": 0
+    }
+  }
+]

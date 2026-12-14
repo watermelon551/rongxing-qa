@@ -1,0 +1,10 @@
+* text=auto
+*.cmd text eol=crlf
+*.py text eol=lf
+*.js text eol=lf
+*.svg text eol=lf
+*.npz binary
+*.png binary
+*.safetensors binary
+*.csv -text whitespace=cr-at-eol
+*.jsonl -text whitespace=cr-at-eol

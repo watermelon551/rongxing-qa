@@ -1,0 +1,845 @@
+{
+  "base": {
+    "correct": 29,
+    "n": 60,
+    "macro_f1": 0.43169140800719746,
+    "matrix": [
+      [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        2,
+        3,
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        5,
+        1,
+        0,
+        0
+      ],
+      [
+        7,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        6,
+        1,
+        1,
+        0,
+        0,
+        2
+      ]
+    ],
+    "details": [
+      {
+        "question": "星期三车牌末位为八能进城不",
+        "label": "A",
+        "pred": "A",
+        "prob": 0.93299
+      },
+      {
+        "question": "温江的温泉大道还让小轿车通过吗",
+        "label": "A",
+        "pred": "A",
+        "prob": 0.86365
+      },
+      {
+        "question": "成都绕城内管到晚上几点",
+        "label": "A",
+        "pred": "A",
+        "prob": 0.9971
+      },
+      {
+        "question": "周末补班还管车牌吗",
+        "label": "A",
+        "pred": "A",
+        "prob": 0.9847
+      },
+      {
+        "question": "绿牌小汽车有没有豁免",
+        "label": "A",
+        "pred": "A",
+        "prob": 0.99939
+      },
+      {
+        "question": "外省牌照在成都受什么管控",
+        "label": "A",
+        "pred": "A",
+        "prob": 0.99995
+      },
+      {
+        "question": "临牌末尾带字母看哪一位",
+        "label": "A",
+        "pred": "A",
+        "prob": 0.98068
+      },
+      {
+        "question": "重污染的时候通行规定有变化吗",
+        "label": "A",
+        "pred": "A",
+        "prob": 0.99693
+      },
+      {
+        "question": "查一下成都交警发布的通告",
+        "label": "A",
+        "pred": "A",
+        "prob": 0.99996
+      },
+      {
+        "question": "赛事当天金沙附近怎么封的",
+        "label": "A",
+        "pred": "A",
+        "prob": 0.9851
+      },
+      {
+        "question": "蓉城此刻气温几度呀",
+        "label": "B",
+        "pred": "B",
+        "prob": 0.99594
+      },
+      {
+        "question": "出门需要雨具么",
+        "label": "B",
+        "pred": "B",
+        "prob": 0.99061
+      },
+      {
+        "question": "外头刮不刮风",
+        "label": "B",
+        "pred": "B",
+        "prob": 0.99686
+      },
+      {
+        "question": "现在成都在飘雨没",
+        "label": "B",
+        "pred": "B",
+        "prob": 0.99924
+      },
+      {
+        "question": "明儿个成都最高温是多少",
+        "label": "B",
+        "pred": "B",
+        "prob": 0.99691
+      },
+      {
+        "question": "想知道室外温度",
+        "label": "B",
+        "pred": "B",
+        "prob": 0.99974
+      },
+      {
+        "question": "锦江附近天空晴朗吗",
+        "label": "B",
+        "pred": "B",
+        "prob": 0.93915
+      },
+      {
+        "question": "今天的降水量是多少",
+        "label": "B",
+        "pred": "B",
+        "prob": 0.99934
+      },
+      {
+        "question": "成都这会儿是阴天还是晴天",
+        "label": "B",
+        "pred": "B",
+        "prob": 0.99985
+      },
+      {
+        "question": "明日会落雨不",
+        "label": "B",
+        "pred": "B",
+        "prob": 0.99973
+      },
+      {
+        "question": "下班碰上暴雨和拥堵该选什么交通工具",
+        "label": "C",
+        "pred": "D",
+        "prob": 0.75454
+      },
+      {
+        "question": "明早上班自驾合适不",
+        "label": "C",
+        "pred": "A",
+        "prob": 0.88813
+      },
+      {
+        "question": "尾号受限又赶时间怎么办",
+        "label": "C",
+        "pred": "A",
+        "prob": 0.99679
+      },
+      {
+        "question": "现在出发去市中心有什么提醒",
+        "label": "C",
+        "pred": "A",
+        "prob": 0.99897
+      },
+      {
+        "question": "天气差的时候通勤怎么安排",
+        "label": "C",
+        "pred": "B",
+        "prob": 0.99969
+      },
+      {
+        "question": "早上车多我坐地铁好还是打车好",
+        "label": "C",
+        "pred": "C",
+        "prob": 0.96867
+      },
+      {
+        "question": "堵在路上怎么调整出行安排",
+        "label": "C",
+        "pred": "C",
+        "prob": 0.77456
+      },
+      {
+        "question": "能给份雨季通勤提示吗",
+        "label": "C",
+        "pred": "B",
+        "prob": 0.9978
+      },
+      {
+        "question": "结合限号和天气帮我做出行决策",
+        "label": "C",
+        "pred": "A",
+        "prob": 0.99954
+      },
+      {
+        "question": "晚高峰需要早点走吗",
+        "label": "C",
+        "pred": "C",
+        "prob": 0.99211
+      },
+      {
+        "question": "从太古里附近的春熙路去天府广场坐哪条线",
+        "label": "D",
+        "pred": "C",
+        "prob": 0.814
+      },
+      {
+        "question": "想从高升桥坐到省体育馆",
+        "label": "D",
+        "pred": "C",
+        "prob": 0.82843
+      },
+      {
+        "question": "火车南站到成都东站要倒车吗",
+        "label": "D",
+        "pred": "A",
+        "prob": 0.60833
+      },
+      {
+        "question": "查查地铁线路怎么转",
+        "label": "D",
+        "pred": "D",
+        "prob": 0.97066
+      },
+      {
+        "question": "金沙博物馆到中医大省医院途经哪些站",
+        "label": "D",
+        "pred": "B",
+        "prob": 0.43502
+      },
+      {
+        "question": "坐轨道交通到金融城怎么换线",
+        "label": "D",
+        "pred": "C",
+        "prob": 0.93496
+      },
+      {
+        "question": "天府三街离孵化园有几站",
+        "label": "D",
+        "pred": "B",
+        "prob": 0.43596
+      },
+      {
+        "question": "从华西坝出发终点牛王庙",
+        "label": "D",
+        "pred": "C",
+        "prob": 0.97371
+      },
+      {
+        "question": "犀浦去东站有没有直达",
+        "label": "D",
+        "pred": "A",
+        "prob": 0.52908
+      },
+      {
+        "question": "锦城广场到世纪城怎样坐车",
+        "label": "D",
+        "pred": "C",
+        "prob": 0.81059
+      },
+      {
+        "question": "看下第37个监测点后面六十分钟的车辆数",
+        "label": "E",
+        "pred": "A",
+        "prob": 0.98757
+      },
+      {
+        "question": "断面9的通行量曲线",
+        "label": "E",
+        "pred": "A",
+        "prob": 0.98331
+      },
+      {
+        "question": "估计一下未来一刻钟驶过多少辆",
+        "label": "E",
+        "pred": "A",
+        "prob": 0.99242
+      },
+      {
+        "question": "想了解接下来车流的变化",
+        "label": "E",
+        "pred": "A",
+        "prob": 0.90244
+      },
+      {
+        "question": "编号88的检测器预测值",
+        "label": "E",
+        "pred": "A",
+        "prob": 0.981
+      },
+      {
+        "question": "帮我推算半小时内的交通量",
+        "label": "E",
+        "pred": "E",
+        "prob": 0.82622
+      },
+      {
+        "question": "哪个时刻预测过车最多",
+        "label": "E",
+        "pred": "E",
+        "prob": 0.97329
+      },
+      {
+        "question": "第3个探头的流量还会增长吗",
+        "label": "E",
+        "pred": "E",
+        "prob": 0.72205
+      },
+      {
+        "question": "路段42车流有何趋势",
+        "label": "E",
+        "pred": "A",
+        "prob": 0.99516
+      },
+      {
+        "question": "把未来十二步的车数画出来",
+        "label": "E",
+        "pred": "A",
+        "prob": 0.98353
+      },
+      {
+        "question": "四川有什么好吃的",
+        "label": "F",
+        "pred": "F",
+        "prob": 0.57122
+      },
+      {
+        "question": "帮我买张演唱会门票",
+        "label": "F",
+        "pred": "A",
+        "prob": 0.50412
+      },
+      {
+        "question": "你可以做啥",
+        "label": "F",
+        "pred": "C",
+        "prob": 0.99958
+      },
+      {
+        "question": "晚安",
+        "label": "F",
+        "pred": "F",
+        "prob": 0.9913
+      },
+      {
+        "question": "讲述一下三国历史",
+        "label": "F",
+        "pred": "A",
+        "prob": 0.79364
+      },
+      {
+        "question": "能推荐大学专业吗",
+        "label": "F",
+        "pred": "A",
+        "prob": 0.58032
+      },
+      {
+        "question": "熊猫基地门票怎么预约",
+        "label": "F",
+        "pred": "A",
+        "prob": 0.79947
+      },
+      {
+        "question": "生成一个表格",
+        "label": "F",
+        "pred": "A",
+        "prob": 0.55722
+      },
+      {
+        "question": "我想订川菜馆",
+        "label": "F",
+        "pred": "B",
+        "prob": 0.64366
+      },
+      {
+        "question": "播放一首歌",
+        "label": "F",
+        "pred": "A",
+        "prob": 0.42848
+      }
+    ]
+  },
+  "parameters": 466944,
+  "loss": [
+    0.8154669572909673,
+    0.26418329366327575,
+    0.041230347324866065
+  ],
+  "torch": "2.10.0+cu130",
+  "lora": {
+    "correct": 53,
+    "n": 60,
+    "macro_f1": 0.8822423706324635,
+    "matrix": [
+      [
+        7,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        8
+      ]
+    ],
+    "details": [
+      {
+        "question": "星期三车牌末位为八能进城不",
+        "label": "A",
+        "pred": "A",
+        "prob": 0.9945
+      },
+      {
+        "question": "温江的温泉大道还让小轿车通过吗",
+        "label": "A",
+        "pred": "D",
+        "prob": 0.70461
+      },
+      {
+        "question": "成都绕城内管到晚上几点",
+        "label": "A",
+        "pred": "A",
+        "prob": 0.99972
+      },
+      {
+        "question": "周末补班还管车牌吗",
+        "label": "A",
+        "pred": "C",
+        "prob": 0.92395
+      },
+      {
+        "question": "绿牌小汽车有没有豁免",
+        "label": "A",
+        "pred": "A",
+        "prob": 0.99998
+      },
+      {
+        "question": "外省牌照在成都受什么管控",
+        "label": "A",
+        "pred": "A",
+        "prob": 1.0
+      },
+      {
+        "question": "临牌末尾带字母看哪一位",
+        "label": "A",
+        "pred": "A",
+        "prob": 0.99648
+      },
+      {
+        "question": "重污染的时候通行规定有变化吗",
+        "label": "A",
+        "pred": "A",
+        "prob": 0.99989
+      },
+      {
+        "question": "查一下成都交警发布的通告",
+        "label": "A",
+        "pred": "A",
+        "prob": 0.99999
+      },
+      {
+        "question": "赛事当天金沙附近怎么封的",
+        "label": "A",
+        "pred": "F",
+        "prob": 0.90951
+      },
+      {
+        "question": "蓉城此刻气温几度呀",
+        "label": "B",
+        "pred": "B",
+        "prob": 0.99329
+      },
+      {
+        "question": "出门需要雨具么",
+        "label": "B",
+        "pred": "B",
+        "prob": 0.99681
+      },
+      {
+        "question": "外头刮不刮风",
+        "label": "B",
+        "pred": "B",
+        "prob": 0.99984
+      },
+      {
+        "question": "现在成都在飘雨没",
+        "label": "B",
+        "pred": "B",
+        "prob": 0.97701
+      },
+      {
+        "question": "明儿个成都最高温是多少",
+        "label": "B",
+        "pred": "B",
+        "prob": 0.93237
+      },
+      {
+        "question": "想知道室外温度",
+        "label": "B",
+        "pred": "B",
+        "prob": 0.99593
+      },
+      {
+        "question": "锦江附近天空晴朗吗",
+        "label": "B",
+        "pred": "B",
+        "prob": 0.99998
+      },
+      {
+        "question": "今天的降水量是多少",
+        "label": "B",
+        "pred": "B",
+        "prob": 1.0
+      },
+      {
+        "question": "成都这会儿是阴天还是晴天",
+        "label": "B",
+        "pred": "B",
+        "prob": 0.99998
+      },
+      {
+        "question": "明日会落雨不",
+        "label": "B",
+        "pred": "B",
+        "prob": 0.99997
+      },
+      {
+        "question": "下班碰上暴雨和拥堵该选什么交通工具",
+        "label": "C",
+        "pred": "D",
+        "prob": 0.59264
+      },
+      {
+        "question": "明早上班自驾合适不",
+        "label": "C",
+        "pred": "C",
+        "prob": 0.99947
+      },
+      {
+        "question": "尾号受限又赶时间怎么办",
+        "label": "C",
+        "pred": "C",
+        "prob": 0.99961
+      },
+      {
+        "question": "现在出发去市中心有什么提醒",
+        "label": "C",
+        "pred": "C",
+        "prob": 0.9967
+      },
+      {
+        "question": "天气差的时候通勤怎么安排",
+        "label": "C",
+        "pred": "C",
+        "prob": 0.99914
+      },
+      {
+        "question": "早上车多我坐地铁好还是打车好",
+        "label": "C",
+        "pred": "C",
+        "prob": 0.99958
+      },
+      {
+        "question": "堵在路上怎么调整出行安排",
+        "label": "C",
+        "pred": "C",
+        "prob": 0.99892
+      },
+      {
+        "question": "能给份雨季通勤提示吗",
+        "label": "C",
+        "pred": "E",
+        "prob": 0.56209
+      },
+      {
+        "question": "结合限号和天气帮我做出行决策",
+        "label": "C",
+        "pred": "C",
+        "prob": 0.99699
+      },
+      {
+        "question": "晚高峰需要早点走吗",
+        "label": "C",
+        "pred": "C",
+        "prob": 0.99853
+      },
+      {
+        "question": "从太古里附近的春熙路去天府广场坐哪条线",
+        "label": "D",
+        "pred": "D",
+        "prob": 0.99985
+      },
+      {
+        "question": "想从高升桥坐到省体育馆",
+        "label": "D",
+        "pred": "D",
+        "prob": 0.99998
+      },
+      {
+        "question": "火车南站到成都东站要倒车吗",
+        "label": "D",
+        "pred": "D",
+        "prob": 0.86543
+      },
+      {
+        "question": "查查地铁线路怎么转",
+        "label": "D",
+        "pred": "D",
+        "prob": 0.99999
+      },
+      {
+        "question": "金沙博物馆到中医大省医院途经哪些站",
+        "label": "D",
+        "pred": "D",
+        "prob": 0.99973
+      },
+      {
+        "question": "坐轨道交通到金融城怎么换线",
+        "label": "D",
+        "pred": "D",
+        "prob": 0.99998
+      },
+      {
+        "question": "天府三街离孵化园有几站",
+        "label": "D",
+        "pred": "D",
+        "prob": 0.99992
+      },
+      {
+        "question": "从华西坝出发终点牛王庙",
+        "label": "D",
+        "pred": "D",
+        "prob": 0.99998
+      },
+      {
+        "question": "犀浦去东站有没有直达",
+        "label": "D",
+        "pred": "D",
+        "prob": 0.99956
+      },
+      {
+        "question": "锦城广场到世纪城怎样坐车",
+        "label": "D",
+        "pred": "D",
+        "prob": 0.99996
+      },
+      {
+        "question": "看下第37个监测点后面六十分钟的车辆数",
+        "label": "E",
+        "pred": "E",
+        "prob": 0.99998
+      },
+      {
+        "question": "断面9的通行量曲线",
+        "label": "E",
+        "pred": "E",
+        "prob": 0.99976
+      },
+      {
+        "question": "估计一下未来一刻钟驶过多少辆",
+        "label": "E",
+        "pred": "E",
+        "prob": 0.99997
+      },
+      {
+        "question": "想了解接下来车流的变化",
+        "label": "E",
+        "pred": "E",
+        "prob": 0.99999
+      },
+      {
+        "question": "编号88的检测器预测值",
+        "label": "E",
+        "pred": "E",
+        "prob": 0.99991
+      },
+      {
+        "question": "帮我推算半小时内的交通量",
+        "label": "E",
+        "pred": "E",
+        "prob": 1.0
+      },
+      {
+        "question": "哪个时刻预测过车最多",
+        "label": "E",
+        "pred": "E",
+        "prob": 0.99999
+      },
+      {
+        "question": "第3个探头的流量还会增长吗",
+        "label": "E",
+        "pred": "E",
+        "prob": 0.99996
+      },
+      {
+        "question": "路段42车流有何趋势",
+        "label": "E",
+        "pred": "E",
+        "prob": 0.99988
+      },
+      {
+        "question": "把未来十二步的车数画出来",
+        "label": "E",
+        "pred": "E",
+        "prob": 0.9997
+      },
+      {
+        "question": "四川有什么好吃的",
+        "label": "F",
+        "pred": "F",
+        "prob": 0.99998
+      },
+      {
+        "question": "帮我买张演唱会门票",
+        "label": "F",
+        "pred": "D",
+        "prob": 0.99472
+      },
+      {
+        "question": "你可以做啥",
+        "label": "F",
+        "pred": "F",
+        "prob": 0.59113
+      },
+      {
+        "question": "晚安",
+        "label": "F",
+        "pred": "F",
+        "prob": 1.0
+      },
+      {
+        "question": "讲述一下三国历史",
+        "label": "F",
+        "pred": "F",
+        "prob": 1.0
+      },
+      {
+        "question": "能推荐大学专业吗",
+        "label": "F",
+        "pred": "F",
+        "prob": 0.99999
+      },
+      {
+        "question": "熊猫基地门票怎么预约",
+        "label": "F",
+        "pred": "D",
+        "prob": 0.90633
+      },
+      {
+        "question": "生成一个表格",
+        "label": "F",
+        "pred": "F",
+        "prob": 0.96955
+      },
+      {
+        "question": "我想订川菜馆",
+        "label": "F",
+        "pred": "F",
+        "prob": 0.98654
+      },
+      {
+        "question": "播放一首歌",
+        "label": "F",
+        "pred": "F",
+        "prob": 0.99999
+      }
+    ]
+  },
+  "seconds": 19.77353929999981,
+  "peak_MiB": 3527.2119140625
+}
